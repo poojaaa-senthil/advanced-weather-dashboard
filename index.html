@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<h1>
+<i class="fa-solid fa-cloud-sun"></i>
+Weather Dashboard
+</h1>
+
+<button
+id="closeBtn"
+class="close hidden"
+aria-label="Close Weather Details">
+
+<i class="fa-solid fa-xmark"></i>
+
+</button>
+
+</div>
+
+<div class="search-box">
+
+<label for="city" class="sr-only">
+Enter City Name
+</label>
+
+<input
+type="text"
+id="city"
+placeholder="Enter City Name"
+autocomplete="off">
+
+<button
+id="searchBtn"
+aria-label="Search Weather">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+</button>
+
+</div>
+
+<div
+id="loading"
+class="loading"
+aria-live="polite">
+
+<div class="spinner"></div>
+
+Loading...
+
+</div>
+
+<p id="error" role="alert"></p>
+
+<div class="weather hidden" id="weather">
+
+<h2 id="cityName"></h2>
+
+<p id="date"></p>
+
+<img
+id="icon"
+alt="Weather Icon">
+
+<h1 id="temp"></h1>
+
+<p id="desc"></p>
+
+<div class="details">
+
+<div class="card">
+<i class="fa-solid fa-temperature-half"></i>
+<h3>Feels Like</h3>
+<p id="feels"></p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-droplet"></i>
+<h3>Humidity</h3>
+<p id="humidity"></p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-wind"></i>
+<h3>Wind Speed</h3>
+<p id="wind"></p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-gauge"></i>
+<h3>Pressure</h3>
+<p id="pressure"></p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-eye"></i>
+<h3>Visibility</h3>
+<p id="visibility"></p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-cloud"></i>
+<h3>Clouds</h3>
+<p id="cloud"></p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-sun"></i>
+<h3>Sunrise</h3>
+<p id="sunrise"></p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-moon"></i>
+<h3>Sunset</h3>
+<p id="sunset"></p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
